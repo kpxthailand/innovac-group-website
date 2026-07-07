@@ -1,0 +1,6 @@
+{
+  "name": "Innovac Group",
+  "description": "Premium B2B industrial coatings, thinners, and chemical solutions developer and manufacturer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
